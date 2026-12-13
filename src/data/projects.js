@@ -1,10 +1,13 @@
 export const projects = [
   {
-    number: '01', name: 'Smart Email Assistant', type: 'AI application',
-    description: 'An AI-assisted application designed to generate contextual email replies and streamline email communication.',
-    problem: 'Writing thoughtful, context-aware replies can interrupt the flow of a busy workday.',
-    solution: 'A focused assistant that combines a familiar inbox workflow with AI-generated responses.',
+    number: '01', name: 'Smart AI Email Assistant', type: 'AI email writing',
+    description: 'An AI-powered email writing companion for drafting professional replies and choosing a tone that fits the conversation.',
+    problem: 'Writing a considered reply from scratch can slow down everyday email communication.',
+    solution: 'Paste an email, choose a reply tone, and review an AI-generated draft before sending.',
     stack: ['Spring Boot', 'Spring AI', 'Google Gemini API', 'React'],
+    image: '/images/smart-ai-email-assistant.png',
+    imageAlt: 'Smart AI Email Assistant writing workspace with a sample email being composed',
+    liveDemo: 'https://smart-ai-email-assistant.vercel.app/',
     accent: 'blue',
   },
   {
@@ -16,11 +19,14 @@ export const projects = [
     accent: 'peach',
   },
   {
-    number: '03', name: 'Speak Sense', type: 'AI interview system',
-    description: 'A virtual interview platform designed to support interview practice and AI-assisted evaluation.',
-    problem: 'Interview preparation often lacks realistic repetition and useful feedback.',
-    solution: 'A guided practice environment for structured interviews with room for AI-assisted reflection.',
-    stack: ['Next.js', 'Tailwind CSS', 'Node.js', 'Express.js', 'AI APIs'],
+    number: '03', name: 'Evalu8', type: 'AI interview coach',
+    description: 'An AI-powered interview practice platform with role-specific mock interviews, real-time feedback, and progress insights.',
+    problem: 'Preparing for interviews can be difficult without realistic practice and actionable feedback.',
+    solution: 'Practice role-specific interview scenarios and use performance insights to improve communication and confidence.',
+    stack: ['Next.js', 'React', 'Tailwind CSS'],
+    image: '/images/evalu8.png',
+    imageAlt: 'Evalu8 sign-in screen for its AI-powered interview practice platform',
+    liveDemo: 'https://evalu8.vercel.app/',
     accent: 'green',
   },
   {
